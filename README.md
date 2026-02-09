@@ -3,7 +3,7 @@
 Small, self-hosted PHP + vanilla JS chat UI that talks to an OpenCode server.
 
 It includes:
-- `legacy-api-viewer.php`: the chat UI (single page, ES5 JS, minimal dependencies)
+- `legacy-api-viewer.php`: the chat UI (single page, ES5 JS, minimal dependencies). Tested on a Kobo e-reader and worked fine.
 - `proxy.php`: an SSE proxy that forwards OpenCode events to the browser and persists a session id
 - `reset.php`: clears the persisted session and deletes it on the OpenCode server
 
